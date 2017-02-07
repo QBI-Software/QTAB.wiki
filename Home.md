@@ -1,6 +1,6 @@
 # Welcome to the QTAB wiki!
 
-This application developed for the QTAB project is a dynamic questionnaire application allowing users to manage questionnaires for different user groups.
+This application developed for the QTAB project is a dynamic questionnaire application allowing researchers to manage questionnaires for different user groups.
 
 ## Basic model
 
@@ -25,8 +25,8 @@ The application provides users with their own login and information regarding th
 
 Further functionality, allows for conditional display of questions in the Multi-page version. This can be quite complex and should be used with careful logic in mind.  The following options are available:
 
-1. Show next if value is <option-val>
-1. Skip next <skip> questions if is/more/less than <option-val> 
+1. Show next if value is [option-val]
+1. Skip next [skip] questions if is/more/less than [option-val] 
 1. Show only checked options (requires corresponding questions to options)
 
 In addition, this study gathers responses about twins and functionality is provided for parent questionnaires to:
