@@ -3,9 +3,9 @@
 Groups are used to show only certain questionnaires to users.  
 
 1. Groups are added under "Users" in the "Admin" interface.  They can also be added elsewhere but they must then be added to Users to make any sense.
-1. Assign required groups to a Questionnaire (or all if not specific)
-1. Assign required groups to each Question - only those matching the groups of the logged in user will be displayed.
-1. Assign required groups to each Choice - only those matching the groups of the logged in user will be displayed.
+1. Assign required groups to a Questionnaire (or **all** if not specific)
+1. Assign required groups to each Question (or **none** if not specific) - only those matching the groups of the logged in user will be displayed.
+1. Assign required groups to each Choice (or **none** if not specific) - only those matching the groups of the logged in user will be displayed.
 
 ### For example:
 
